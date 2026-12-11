@@ -1,0 +1,12 @@
+{
+  "name": "guptas-bridal-jewellery",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "setup": "node scripts/setup-admin.mjs",
+    "build": "node scripts/build-worker.mjs",
+    "start": "npm run build && node server.mjs"
+  }
+}
